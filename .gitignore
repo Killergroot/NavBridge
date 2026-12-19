@@ -1,0 +1,25 @@
+*.iml
+.gradle
+.kotlin/
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Local signing material and credentials
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.key
+*.pem
+*.keys
+key.properties
+keystore.properties
+secrets.properties
+.env
+.env.*
